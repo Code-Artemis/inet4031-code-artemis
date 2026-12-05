@@ -1,0 +1,9 @@
+Dataset Reproducibility Test
+Random seed: 42
+=== Original Dataset Hash ===
+d184b16db1fc2dedcf14cb1a7a2cc9d3c156d4798cf9c133872f1b7121711abc  capstone/ml-ai/dataset.csv
+=== Regenerate Dataset ===
+Successfully generated 5000 tickets.
+Dataset saved to: /home/code-artemis/inet4031-code-artemis/capstone/ml-ai/dataset.csv
+=== Regenerated Dataset Hash ===
+d184b16db1fc2dedcf14cb1a7a2cc9d3c156d4798cf9c133872f1b7121711abc  capstone/ml-ai/dataset.csv
