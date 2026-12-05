@@ -1,0 +1,39 @@
+]633;E;echo "Environment Checkpoint";0c0440db-c053-4089-967d-e7dd593f90a3]633;CEnvironment Checkpoint
+Tue Nov 24 10:24:42 PM UTC 2026
+=== Kubernetes Nodes ===
+NAME     STATUS   ROLES           AGE   VERSION
+ash888   Ready    control-plane   41d   v1.36.5+k3s1
+=== All Pods ===
+NAMESPACE     NAME                                             READY   STATUS      RESTARTS         AGE
+default       db-79669457d5-r64wx                              1/1     Running     2 (33m ago)      4d2h
+default       db-exporter-5bd684db7b-hcfnt                     1/1     Running     7 (2d18h ago)    17d
+default       web-6fb964c8f7-rhxxz                             1/1     Running     8 (2d18h ago)    4d1h
+kube-system   coredns-7cfb7bc9c7-nq5h5                         1/1     Running     30 (2d18h ago)   41d
+kube-system   helm-install-traefik-cj5bc                       0/1     Completed   2 (41d ago)      41d
+kube-system   helm-install-traefik-crd-jktvb                   0/1     Completed   0                41d
+kube-system   local-path-provisioner-77b9867795-kfqxw          1/1     Running     21 (2d18h ago)   41d
+kube-system   metrics-server-6dc596dfb8-tsthp                  1/1     Running     57 (10m ago)     41d
+kube-system   svclb-traefik-258ab131-bx9rv                     2/2     Running     42 (2d18h ago)   41d
+kube-system   traefik-7c8544f77-x67g7                          1/1     Running     28 (2d18h ago)   41d
+monitoring    prometheus-kube-state-metrics-86f6b846bf-ds2s4   1/1     Running     17 (2d18h ago)   36d
+monitoring    prometheus-prometheus-node-exporter-mgv4m        1/1     Running     22 (2d18h ago)   36d
+monitoring    prometheus-server-6944b769c9-w7gqp               2/2     Running     31 (2d18h ago)   24d
+=== NetworkPolicies ===
+NAME         POD-SELECTOR   AGE
+db-clients   app=db         17d
+=== Web Application Health ===
+{"status":"ok"}
+
+=== Database Check ===
+Using Week 9 sql.sh because Week 10 sql.sh is missing.
+tickets: 3
+=== Deployment Logs ===
+2026-11-24 22:16:25 up to date at d427819
+2026-11-24 22:18:02 up to date at d427819
+2026-11-24 22:20:02 up to date at d427819
+2026-11-24 22:22:02 up to date at d427819
+2026-11-24 22:24:02 up to date at d427819
+=== Available Memory ===
+               total        used        free      shared  buff/cache   available
+Mem:           5.3Gi       1.9Gi       1.4Gi        19Mi       2.2Gi       3.4Gi
+Swap:          3.9Gi          0B       3.9Gi

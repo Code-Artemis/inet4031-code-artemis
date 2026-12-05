@@ -1,0 +1,20 @@
+{
+    "category": {
+        "baseline_accuracy": 0.191,
+        "baseline_macro_f1": 0.06414777497900923,
+        "model_accuracy": 1.0,
+        "model_macro_f1": 1.0
+    },
+    "severity": {
+        "baseline_accuracy": 0.347,
+        "baseline_macro_f1": 0.17173966839891117,
+        "model_accuracy": 0.97,
+        "model_macro_f1": 0.9700974608805817
+    },
+    "dataset": {
+        "total_tickets": 5000,
+        "training_tickets": 4000,
+        "testing_tickets": 1000,
+        "random_seed": 42
+    }
+}
