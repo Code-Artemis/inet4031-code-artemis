@@ -1,0 +1,2 @@
+IMAGE            ID             DISK USAGE   CONTENT SIZE   EXTRA
+ml-ai-infer:v2   e1ced4030577        558MB          130MB        

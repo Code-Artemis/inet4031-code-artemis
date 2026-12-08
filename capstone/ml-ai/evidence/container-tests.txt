@@ -1,0 +1,14 @@
+Docker Container Testing
+Tue Dec  8 05:39:46 PM UTC 2026
+=== Prediction Test ===
+{
+  "advisory": true,
+  "category": "Network",
+  "confidence": 0.9847,
+  "severity": "High"
+}
+=== Non-Root User ===
+uid=10001(mluser) gid=10001(mluser) groups=10001(mluser)
+=== Memory Usage ===
+CONTAINER ID   NAME         CPU %     MEM USAGE / LIMIT   MEM %     NET I/O          BLOCK I/O   PIDS
+6dfa807977d4   ml-ai-test   0.03%     92.41MiB / 384MiB   24.07%    2.5kB / 1.37kB   0B / 0B     3
